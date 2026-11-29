@@ -9,11 +9,9 @@
     "Room in a Shared Apartment",
     "* if balcony is available",
     "Unit Object type Floor Area living space Rental price flatrate Availability",
-    "E 105 Studio mit Balkon",
-    "OG 1 35,64 m² 1.020,00 € Available 01.03.2027",
     "Have any questions about our serviced apartments? We will be happy to discuss them in more detail with you. Simply get in touch by telephone, via the Quartier app, by email, or using the contact form."
    ],
-   "hash": "2ba80ba5f639647179fc1e4b3535ca78"
+   "hash": "4c261c9c4375d16e4fe873c7ba52d97c"
   },
   "Rosenberg (daireler)": {
    "lines": [
@@ -274,5 +272,5 @@
    "hash": "0d2b2e47c11b9540093c258f8989e15d"
   }
  },
- "unreadable_warned": "2026-11-28"
+ "unreadable_warned": "2026-11-29"
 }
