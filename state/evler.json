@@ -9,10 +9,9 @@
     "Room in a Shared Apartment",
     "* if balcony is available",
     "Unit Object type Floor Area living space Rental price flatrate Availability",
-    "OG 5 25,66 m² 595,00 € Available 01.06.2027",
     "Have any questions about our serviced apartments? We will be happy to discuss them in more detail with you. Simply get in touch by telephone, via the Quartier app, by email, or using the contact form."
    ],
-   "hash": "3f4686e4bfd747a286a52e0e3dc7515e"
+   "hash": "4c261c9c4375d16e4fe873c7ba52d97c"
   },
   "Rosenberg (daireler)": {
    "lines": [
@@ -26,12 +25,10 @@
     "Unit Object type Floor Area living space Rental price Rental price utilities Rental price total Availability",
     "B2-404 Typ 5 2-Zimmer Wohnung",
     "OG 4 62,32 m² 1.130,00 € 232,00 € 1.362,00 € Available 01.02.2027",
-    "B3-201 Typ 1 2-Zimmer Wohnung",
-    "OG 2 63,62 m² 1.240,00 € 254,00 € 1.494,00 € Available 01.12.2026",
     "rosenberg.no_parking_spaces_available",
     "Have any questions about our serviced apartments? We will be happy to discuss them in more detail with you. Simply get in touch by telephone, via the Quartier app, by email, or using the contact form."
    ],
-   "hash": "3fc8ce5ab00c3e6ee888888cea9d9b3a"
+   "hash": "ff5ab7117b36c5fdd0c0dd02e6b75044"
   },
   "studenten.hn / GEWO": {
    "lines": [
@@ -273,5 +270,5 @@
    "hash": "0d2b2e47c11b9540093c258f8989e15d"
   }
  },
- "unreadable_warned": "2026-11-30"
+ "unreadable_warned": "2026-12-01"
 }
