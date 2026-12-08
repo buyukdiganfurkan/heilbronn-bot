@@ -23,14 +23,20 @@
     "Floor Plan Two-Room Apartment",
     "rosenberg.no_apartments_available",
     "Unit Object type Floor Area living space Rental price Rental price utilities Rental price total Availability",
+    "B2-302 Typ 6 2-Zimmer Wohnung",
+    "OG 3 53,66 m² 1.130,00 € 232,00 € 1.362,00 € Available 01.04.2027",
+    "B2-304 Typ 5 2-Zimmer Wohnung",
+    "OG 3 61,92 m² 1.130,00 € 232,00 € 1.362,00 € Available 01.04.2027",
     "B2-404 Typ 5 2-Zimmer Wohnung",
     "OG 4 62,32 m² 1.130,00 € 232,00 € 1.362,00 € Available 01.02.2027",
     "B3-201 Typ 1 2-Zimmer Wohnung",
     "OG 2 63,62 m² 1.240,00 € 254,00 € 1.494,00 € Available 01.01.2027",
-    "rosenberg.no_parking_spaces_available",
+    "Title Type Rental price flatrate Availability",
+    "TG2-1.002 Underground parking 75,00 € Available 01.04.2027",
+    "TG2-1.003 Underground parking 75,00 € Available 01.04.2027",
     "Have any questions about our serviced apartments? We will be happy to discuss them in more detail with you. Simply get in touch by telephone, via the Quartier app, by email, or using the contact form."
    ],
-   "hash": "5d4f17bb902ac4e4aa562e455ce11fe5"
+   "hash": "26f621ea5e4a6e2ceb4e2e6c3dbc8a24"
   },
   "studenten.hn / GEWO": {
    "lines": [
