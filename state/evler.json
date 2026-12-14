@@ -65,7 +65,7 @@
     "All-in-Miete",
     "APARTMENTS",
     "MIETEN",
-    "+++ Alle Apartments vermietet +++ Interesse ab März 2027? +++ Schreib uns! +++",
+    "+++ Apartments und Stellplätze verfügbar +++ Ab März 2027 +++ Jetzt mieten! +++",
     "Ich helfe gerne bei Fragen, schaue nach eurer Sicherheit und liebe es coole Events für die Community zu organisieren.",
     "239 Apartments",
     "(ca. 23-66 m²)",
@@ -96,7 +96,7 @@
     "Registriere dich und wähle dein Wunsch-Apartment aus.",
     "JETZT MIETEN >>"
    ],
-   "hash": "55216548c144491e888d9a7ed547524d"
+   "hash": "3d51e14692d2fd5d420ebf1b98ffdc84"
   },
   "i Live Campus Living": {
    "lines": [
@@ -105,7 +105,7 @@
     "All-in-Miete",
     "APARTMENTS",
     "MIETEN",
-    "+++ Alle Apartments vermietet +++ Interesse ab März 2027? +++ Schreib uns! +++",
+    "+++ Apartments und Stellplätze verfügbar +++ Ab März 2027 +++ Jetzt mieten! +++",
     "Ich helfe gerne bei Fragen, schaue nach eurer Sicherheit und liebe es coole Events für die Community zu organisieren.",
     "180 Apartments",
     "(ca. 21-56 m²)",
@@ -131,7 +131,7 @@
     "Registriere dich und wähle dein Wunsch-Apartment aus.",
     "JETZT MIETEN >>"
    ],
-   "hash": "189eaae2a64776b83d3227f3c3f65a5f"
+   "hash": "d7a07eeaccc333747711bce6cf469f1c"
   },
   "PUROpartment": {
    "lines": [
@@ -278,5 +278,5 @@
    "hash": "f4378339ea08a1f6247254eda9561504"
   }
  },
- "unreadable_warned": "2026-12-13"
+ "unreadable_warned": "2026-12-14"
 }
